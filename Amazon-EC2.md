@@ -15,7 +15,7 @@
 
 ---
 
- ## 1) AWS EC2 인스턴스 생성
+## 1) AWS EC2 인스턴스 생성
 - **EC2**는 AWS에서 제공하는 성능, 용량 등을 유동적으로 사용할 수 있는 서버이다.
 - 무료로 제공되는 프리 티어 플랜의 제한은 **월 750시간**이며 **t2.micro**만 사용 가능하다.
 
@@ -68,7 +68,7 @@
     ![image](https://user-images.githubusercontent.com/66625672/168080069-55dca944-9230-4d37-ba58-84e89bbe51eb.png)
     
 3. 생성된 탄력적 IP에 대해 이전에 생성한 인스턴스와 연결한다.
-    - 탄력적 IP는 _생성하고 EC2 서버에 연결하지 않으면 비용이 발생_하므로 곧바로 EC2와 연결해야 한다.
+    - 탄력적 IP는 _EC2 서버에 연결하지 않으면 비용이 발생_ 하므로 곧바로 EC2와 연결해야 한다.
   
 ---
  
@@ -76,11 +76,16 @@
 
 ### [Putty 설정]
 1. [PuTTY](https://www.putty.org/)와 [PuTTYgen](https://www.puttygen.com/)을 다운로드한다.
+
 2. PuTTYgen을 실행하고 이전에 생성한 pem 키를 ppk 파일로 생성한다.
+    - 상단 'Conversions' → 'Import key'로 pem 키 선택 → 'Save private key' 버튼 클릭
+
 3. PuTTY를 실행하여 각 항목을 다음과 같이 구성한다.
     - Hostname: ec2-user@탄력적 IP 주소
     - Port:22
     - Connection type: SSH
+
 4. Connection → SSH → Auth에서 ppk 파일을 불러온다.
+
 5. 현재의 설정을 저장한 뒤 PuTTY로 Open한다.
   
