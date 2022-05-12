@@ -1,21 +1,19 @@
 # 클라우드 서비스
 - 클라우드 서비스를 제공하는 방법에는 다음의 3가지가 있다.
-  1. **IaaS**(Infrastructure as a Service)
-      - 기존 물리 장비를 미들웨어와 함께 묶어둔 추상화 서비스
-      - 가상머신, 스토리지, 네트워크, 운영체제 등 IT 인프라를 대여해 주는 서비스
-      - AWS EC2, S3 등
-  2. **PaaS**(Platform as a Service)
-      - IaaS에서 한 번 더 추상화 한 서비스
-      - 한 번 더 추상화했기 때문에 많은 기능이 자동화되어 있음
-      - AWS Beanstalk, Heroku 등
-  3. **SaaS**(Software as a Service)
-      - 소프트웨어 서비스
-      - Google Drive, Drobbox 등
 
-* 본 프로젝트에서는 **AWS**를 사용하는 것으로 한다.
+1. **IaaS**(Infrastructure as a Service)
+  - 기존 물리 장비를 미들웨어와 함께 묶어둔 추상화 서비스
+  - 가상머신, 스토리지, 네트워크, 운영체제 등 IT 인프라를 대여해 주는 서비스
+  - AWS EC2, S3 등
+2. **PaaS**(Platform as a Service)
+  - IaaS에서 한 번 더 추상화 한 서비스
+  - 한 번 더 추상화했기 때문에 많은 기능이 자동화되어 있음
+  - AWS Beanstalk, Heroku 등
+3. **SaaS**(Software as a Service)
+  - 소프트웨어 서비스
+  - Google Drive, Drobbox 등
 
 ---
-
 
  ## 1) AWS EC2 인스턴스 생성
 - **EC2**는 AWS에서 제공하는 성능, 용량 등을 유동적으로 사용할 수 있는 서버이다.
@@ -26,16 +24,17 @@
 
 2. AMI를 생성한다.
     - 프리 티어로 사용 가능한 **Amazon Linux 2 AMI** 선택 후 진행
-    ![image](https://user-images.githubusercontent.com/66625672/168077217-d039e94f-e31d-4eaf-a4ca-36e9bc82e33c.png)
 
 3. 인스턴스 유형으로 **t2.micro**를 선택한다.
 
 4. **키 페어**를 생성한다.
-    - 인스턴스 접근을 위해 **pem 키** 할당
-    - 인스턴스는 지정된 pem 키와 매칭되는 공개 키를 가지고 있음
-    - pem 키는 이후 EC2 서버에 접속할 때 필수로 요구되므로 철저한 관리가 요구됨
-    ![image](https://user-images.githubusercontent.com/66625672/168078017-d2269a31-3159-40ca-bd25-5d1298a17f5f.png)
-    
+
+  ![image](https://user-images.githubusercontent.com/66625672/168078017-d2269a31-3159-40ca-bd25-5d1298a17f5f.png)
+
+  - 인스턴스 접근을 위해 **pem 키** 할당
+  - 인스턴스는 지정된 pem 키와 매칭되는 공개 키를 가지고 있음
+  - pem 키는 이후 EC2 서버에 접속할 때 필수로 요구되므로 철저한 관리가 요구됨
+
 5. 스토리지의 크기를 프리 티어가 사용할 수 있는 최대 크기인 **30GB**로 설정한다.
 
 6. 세부 정보 구성 등의 세부 설정은 기본 설정대로 진행한다.
@@ -49,15 +48,14 @@
 1. '보안 그룹' 탭으로 이동하여 '보안 그룹 생성' 버튼을 클릭한다.
 
 2. 보안 그룹 이름 및 설명, 인바운드 규칙을 다음과 같이 정의한다.
-    - 아웃바운드 규칙은 기본 설정으로 두고 진행
+  - 아웃바운드 규칙은 기본 설정으로 두고 진행
 
-    ![image](https://user-images.githubusercontent.com/66625672/168082527-328f1356-ab9e-4a41-8905-cd0b87e901f9.png). 
+  ![image](https://user-images.githubusercontent.com/66625672/168082527-328f1356-ab9e-4a41-8905-cd0b87e901f9.png)
 
 3. 생성한 인스턴스의 보안 그룹을 변경한다.
-    - 기존에 설정된 launch-wizard-1 보안 그룹은 제거함
+  - 기존에 설정된 launch-wizard-1 보안 그룹은 제거함
 
 ---
-
 
 ## 3) 탄력적 IP 설정
 - AWS의 고정 IP를 **탄력적 IP**(Elastic IP)라고 한다.
@@ -67,11 +65,10 @@
 
 2. 별다른 설정 없이 '할당' 버튼을 클릭한다.. 
   
-    ![image](https://user-images.githubusercontent.com/66625672/168080069-55dca944-9230-4d37-ba58-84e89bbe51eb.png)
+  ![image](https://user-images.githubusercontent.com/66625672/168080069-55dca944-9230-4d37-ba58-84e89bbe51eb.png)
     
 3. 생성된 탄력적 IP에 대해 이전에 생성한 인스턴스와 연결한다.
-    - 탄력적 IP는 _생성하고 EC2 서버에 연결하지 않으면 비용이 발생_하므로 곧바로 EC2와 연결해야 한다.
-  
+  - 탄력적 IP는 _생성하고 EC2 서버에 연결하지 않으면 비용이 발생_하므로 곧바로 EC2와 연결해야 한다.
   
 ---
  
