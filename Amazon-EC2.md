@@ -29,7 +29,7 @@
 
 4. **키 페어**를 생성한다.
 
-  ![image](https://user-images.githubusercontent.com/66625672/168078017-d2269a31-3159-40ca-bd25-5d1298a17f5f.png)
+    ![image](https://user-images.githubusercontent.com/66625672/168078017-d2269a31-3159-40ca-bd25-5d1298a17f5f.png)
 
   - 인스턴스 접근을 위해 **pem 키** 할당
   - 인스턴스는 지정된 pem 키와 매칭되는 공개 키를 가지고 있음
@@ -50,7 +50,7 @@
 2. 보안 그룹 이름 및 설명, 인바운드 규칙을 다음과 같이 정의한다.
     - 아웃바운드 규칙은 기본 설정으로 두고 진행
 
-  ![image](https://user-images.githubusercontent.com/66625672/168082527-328f1356-ab9e-4a41-8905-cd0b87e901f9.png)
+    ![image](https://user-images.githubusercontent.com/66625672/168082527-328f1356-ab9e-4a41-8905-cd0b87e901f9.png)
 
 3. 생성한 인스턴스의 보안 그룹을 변경한다.
     - 기존에 설정된 launch-wizard-1 보안 그룹은 제거함
@@ -65,7 +65,7 @@
 
 2. 별다른 설정 없이 '할당' 버튼을 클릭한다.. 
   
-  ![image](https://user-images.githubusercontent.com/66625672/168080069-55dca944-9230-4d37-ba58-84e89bbe51eb.png)
+    ![image](https://user-images.githubusercontent.com/66625672/168080069-55dca944-9230-4d37-ba58-84e89bbe51eb.png)
     
 3. 생성된 탄력적 IP에 대해 이전에 생성한 인스턴스와 연결한다.
     - 탄력적 IP는 _생성하고 EC2 서버에 연결하지 않으면 비용이 발생_하므로 곧바로 EC2와 연결해야 한다.
