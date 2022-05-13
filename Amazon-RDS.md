@@ -64,3 +64,18 @@
     - **max_connections**: 150
 
 4. RDS 인스턴스로 이동하여 RDS 파라미터 그룹을 현재의 파라미터 그룹으로 변경한다.
+
+---
+
+## 4) PuTTY를 이용하여 RDS 접근
+- MySQL 접근 테스트를 위해 MySQL CLI를 설치한다.
+  ```
+  sudo yum install mysql
+  ```
+
+- 설치 후 계정, 비밀번호, 호스트 주소를 사용하여 RDS에 접속한다.
+  ```
+  mysql -u 사용자이름 -p -h 호스트주소
+  ```
+
+  ![image](https://user-images.githubusercontent.com/66625672/168197102-029a08d5-1754-4f21-aff7-3802b250ad36.png)
