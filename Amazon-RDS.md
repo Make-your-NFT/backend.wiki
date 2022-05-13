@@ -78,4 +78,4 @@
   mysql -u 사용자이름 -p -h 호스트주소
   ```
 
-  ![image](https://user-images.githubusercontent.com/66625672/168197102-029a08d5-1754-4f21-aff7-3802b250ad36.png)
+  ![image](https://user-images.githubusercontent.com/66625672/168197275-9ccbcad6-086c-4a03-ab5f-f411a3dd64ae.png)
