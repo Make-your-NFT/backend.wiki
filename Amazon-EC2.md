@@ -94,26 +94,26 @@
 ## 5) Amazon Linux 서버 설정
 1. Java 8 설치
 
-  ```linux
-  sudo yum install -y java-1.8.0-openjdk-devel.x86_64
-  sudo /usr/sbin/alternatives --config java
-  sudo yum remove java-1.7.0-openjdk
-  ```
+    ```linux
+    sudo yum install -y java-1.8.0-openjdk-devel.x86_64
+    sudo /usr/sbin/alternatives --config java
+    sudo yum remove java-1.7.0-openjdk
+    ```
 
 2. Timezone 변경
 
-  ```linux
-  sudo rm /etc/localtime
-  sudo ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime
-  ```
+    ```linux
+    sudo rm /etc/localtime
+    sudo ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime
+    ```
   
 3. Hostname 변경
     - [Amazon EC2의 Linux 인스턴스용 사용 설명서](https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/set-hostname.html)를 참고
 
-  ```linux
-  sudo hostnamectl set-hostname webserver.mynproject.com
-  sudo reboot
-  ```
+    ```linux
+    sudo hostnamectl set-hostname webserver.mynproject.com
+    sudo reboot
+    ```
   
-  ![image](https://user-images.githubusercontent.com/66625672/168092568-eb79d2db-84f3-4ace-80a4-c6a4aa1799a9.png)
+    ![image](https://user-images.githubusercontent.com/66625672/168092568-eb79d2db-84f3-4ace-80a4-c6a4aa1799a9.png)
   
